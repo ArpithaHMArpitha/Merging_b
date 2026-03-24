@@ -1,6 +1,6 @@
 num = int(input("Enter a number: "))
 
 if num % 2 == 0:
-    print("Even number")
+    print("Number is even")
 else:
-    print("Odd number")
+    print("Number is Odd")
